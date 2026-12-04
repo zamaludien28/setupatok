@@ -1,0 +1,23 @@
+---
+// The site footer — ONE copy, rendered for every page by src/layouts/Site.astro.
+// Starter: replace the name and add this business's real details (address,
+// hours, contact). The links come from the ONE list at the top of
+// src/layouts/Site.astro, the same as the header's. Same container as the
+// header. Never invent facts.
+interface Props {
+  links?: { href: string; label: string }[];
+}
+// eslint-disable-next-line no-undef -- Astro is the component global
+const { links = [] } = Astro.props;
+const brand = "Desa Setupatok";
+const year = new Date().getFullYear();
+---
+
+<footer class="border-t border-[#284F41] bg-[#173E31] text-white">
+  <div class="mx-auto grid max-w-7xl gap-10 px-5 py-12 sm:px-8 lg:grid-cols-[1.2fr_1fr_1fr] lg:px-12">
+    <div><div class="flex items-center gap-3"><span class="grid size-10 place-items-center rounded-xl bg-[#C9A24D] font-serif text-xl text-[#173E31]">S</span><p class="font-bold">{brand}</p></div><p class="mt-4 max-w-sm text-sm leading-7 text-white/65">Portal resmi Pemerintah Desa Setupatok, Kabupaten Cirebon, Jawa Barat.</p></div>
+    <div><p class="font-bold text-[#E8D39A]">Tautan cepat</p><nav class="mt-4 flex flex-col gap-3 text-sm text-white/70" aria-label="Footer">{links.map((l) => <a href={l.href} class="transition hover:text-white">{l.label}</a>)}</nav></div>
+    <div><p class="font-bold text-[#E8D39A]">Kantor desa</p><p class="mt-4 text-sm leading-7 text-white/70">Desa Setupatok, Kabupaten Cirebon<br />Jawa Barat, Indonesia<br />Senin–Jumat, 08.00–15.00 WIB</p></div>
+  </div>
+  <div class="border-t border-white/10"><div class="mx-auto max-w-7xl px-5 py-5 text-xs text-white/50 sm:px-8 lg:px-12">© {year} {brand}. Melayani dengan sepenuh hati.</div></div>
+</footer>

@@ -1,0 +1,18 @@
+---
+import Base from "../../layouts/Base.astro";
+import AdminDashboard from "../../components/AdminDashboard";
+import AdminDataManager from "../../components/AdminDataManager";
+import AdminContentManager from "../../components/AdminContentManager";
+import AdminOperations from "../../components/AdminOperations";
+---
+<Base title="Dashboard Admin Desa Setupatok" description="Kelola pengajuan layanan dan informasi Desa Setupatok.">
+  <AdminDashboard client:only="react" />
+  <main class="mx-auto max-w-7xl px-5 pb-10 sm:px-8">
+    <AdminDataManager client:only="react" />
+    <AdminContentManager client:only="react" />
+    <AdminOperations client:only="react" />
+  </main>
+</Base>
+---
+<script></script>
+<style>button,input,select,textarea{font:inherit}</style>

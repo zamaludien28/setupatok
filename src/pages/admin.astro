@@ -1,0 +1,7 @@
+---
+import Site from "../layouts/Site.astro";
+import { UserButton } from "../components/auth/KleapAuth";
+---
+<Site title="Admin Desa Setupatok" description="Akses pengelolaan layanan dan informasi Desa Setupatok.">
+<main class="grid min-h-[70vh] place-items-center bg-[#F1F5F1] px-5 py-16"><section class="w-full max-w-md rounded-3xl bg-white p-8 shadow-xl shadow-[#173E31]/10 sm:p-10"><div class="mx-auto grid size-14 place-items-center rounded-2xl bg-[#1F5F4A] font-serif text-2xl text-[#E8D39A]">S</div><h1 class="mt-6 text-center font-serif text-3xl font-semibold text-[#173E31]">Masuk Admin Desa</h1><p class="mt-2 text-center text-sm text-slate-500">Kelola layanan dan informasi Setupatok</p><div class="mt-8 flex justify-center"><UserButton client:only="react" /></div><p class="mt-6 text-center text-xs leading-6 text-slate-400">Gunakan akun desa untuk membuka dashboard pengelolaan.</p></section></main>
+</Site>
