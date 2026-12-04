@@ -1,3 +1,5 @@
+"use client";
+
 import { useEffect, useState } from 'react';
 import { getKleapDb } from '@/lib/kleap-db';
 import { AuthGate } from '@/components/auth/KleapAuth';

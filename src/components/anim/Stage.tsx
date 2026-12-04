@@ -1,3 +1,5 @@
+"use client";
+
 /* eslint-disable */
 // Kleap MOTION RUNTIME — a declarative, time-driven animation engine (the model
 // composes SCENES on top of this; it never re-implements the mechanics).

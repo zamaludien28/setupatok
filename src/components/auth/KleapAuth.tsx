@@ -1,3 +1,5 @@
+"use client";
+
 /**
  * Kleap Database — ready-made auth UI. Email/password, fully wired, BULLETPROOF.
  *
